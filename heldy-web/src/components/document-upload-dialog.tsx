@@ -137,7 +137,7 @@ export function UploadDocumentDialog({
               id="doc-file-input"
             />
             {file ? (
-              <div className="flex items-center gap-3 rounded-xl border border-brand-teal/40 bg-brand-teal/5 p-3">
+              <div className="flex items-center gap-3 rounded-lg border border-brand-teal/40 bg-brand-teal/5 p-3">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-brand-blue/10">
                   <FileText className="size-5 text-brand-blue" aria-hidden />
                 </span>
@@ -172,7 +172,7 @@ export function UploadDocumentDialog({
                   setDragOver(false);
                   pickFile(e.dataTransfer.files?.[0] ?? null);
                 }}
-                className={`flex w-full flex-col items-center gap-2 rounded-xl border border-dashed p-6 text-center transition-colors ${dragOver ? "border-brand-teal bg-brand-teal/5" : "border-[#333333] hover:border-brand-teal/60"}`}
+                className={`flex w-full flex-col items-center gap-2 rounded-lg border border-dashed p-6 text-center transition-colors ${dragOver ? "border-brand-teal bg-brand-teal/5" : "border-[#333333] hover:border-brand-teal/60"}`}
                 aria-label="Choose or drop a file to upload"
               >
                 <UploadCloud className="size-8 text-text-tertiary" aria-hidden />
@@ -190,7 +190,6 @@ export function UploadDocumentDialog({
             <Label htmlFor="doc-title">Title</Label>
             <Input
               id="doc-title"
-              className="h-11 rounded-xl"
               placeholder="Blood Test Feb 2026"
               aria-invalid={!!errors.title}
               aria-describedby={errors.title ? "title-error" : undefined}
@@ -213,7 +212,7 @@ export function UploadDocumentDialog({
                   setValue("categoryId", v ?? undefined);
                 }}
               >
-                <SelectTrigger id="doc-category" className="h-11 w-full rounded-xl">
+                <SelectTrigger id="doc-category" className="w-full">
                   <SelectValue placeholder="Select…" />
                 </SelectTrigger>
                 <SelectContent className="max-h-60">
@@ -230,7 +229,6 @@ export function UploadDocumentDialog({
               <Input
                 id="doc-date"
                 type="date"
-                className="h-11 rounded-xl"
                 {...register("documentDate")}
               />
             </div>
@@ -240,7 +238,6 @@ export function UploadDocumentDialog({
             <Label htmlFor="doc-notes">Notes</Label>
             <Textarea
               id="doc-notes"
-              className="min-h-20 rounded-xl"
               placeholder="Optional notes (e.g. cholesterol slightly elevated)"
               {...register("notes")}
             />

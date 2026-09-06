@@ -40,7 +40,7 @@ export function DocumentCard({ document }: { document: DocumentItem }) {
 
   return (
     <article
-      className="group flex flex-col overflow-hidden rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:border-[#333333] hover:shadow-card-hover"
+      className="group flex flex-col overflow-hidden rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card shadow-card transition-all duration-200 hover:-translate-y-0.5 hover:border-[#333333] hover:shadow-card-hover"
       aria-label={`Document: ${document.file_name}`}
     >
       <Link
@@ -59,7 +59,7 @@ export function DocumentCard({ document }: { document: DocumentItem }) {
           </h3>
         </Link>
         <CategoryBadge category={document.category} />
-        <p className="text-xs text-[#666666]">
+        <p className="text-xs text-text-tertiary">
           {formatDate(document.document_date ?? document.upload_date)} ·{" "}
           {formatFileSize(document.file_size)}
         </p>
@@ -107,7 +107,7 @@ export function DocumentCardCompact({ document }: { document: DocumentItem }) {
     <Link
       href={`/documents/${document.id}`}
       className={cn(
-        "flex items-center gap-3 rounded-xl border border-border bg-bg-card px-4 py-3 shadow-card",
+        "flex items-center gap-3 rounded-lg border border-border bg-bg-card px-4 py-3 shadow-card",
         "transition-colors hover:border-[#333333] hover:bg-bg-elevated",
       )}
       aria-label={`Document: ${document.file_name}`}

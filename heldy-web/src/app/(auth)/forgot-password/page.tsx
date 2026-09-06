@@ -42,7 +42,7 @@ export default function ForgotPasswordPage() {
   }
 
   return (
-    <div className="rounded-2xl border border-border bg-card p-6 shadow-card sm:p-8">
+    <div className="rounded-lg border border-border bg-card p-6 shadow-card sm:p-8">
       {sent ? (
         <div className="flex flex-col items-center py-4 text-center">
           <CheckCircle2 className="mb-4 size-12 text-brand-teal" aria-hidden />
@@ -69,7 +69,6 @@ export default function ForgotPasswordPage() {
               <Input
                 id="email"
                 type="email"
-                className="h-12 rounded-xl"
                 placeholder="you@example.com"
                 autoComplete="email"
                 aria-invalid={!!errors.email}

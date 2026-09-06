@@ -48,7 +48,7 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="rounded-2xl border border-border bg-card p-6 shadow-card sm:p-8">
+    <div className="rounded-lg border border-border bg-card p-6 shadow-card sm:p-8">
       <div className="mb-8">
         <h1 className="text-xl font-semibold text-foreground">Welcome back</h1>
         <p className="mt-1 text-sm text-text-secondary">

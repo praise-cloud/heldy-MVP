@@ -56,10 +56,10 @@ export default function DashboardPage() {
     <div className="space-y-8">
       {/* Welcome */}
       <section aria-labelledby="dashboard-title">
-        <p className="text-sm text-[#666666]">Welcome back</p>
+        <p className="text-sm text-text-tertiary">Welcome back</p>
         <h1
           id="dashboard-title"
-          className="mt-1 text-2xl font-semibold text-foreground sm:text-3xl"
+          className="mt-1 text-[28px] font-semibold text-foreground"
         >
           Hi, {firstName} 👋
         </h1>
@@ -78,7 +78,7 @@ export default function DashboardPage() {
                 <Button
                   key={action.key}
                   variant="cta"
-                  className="h-auto min-h-[96px] flex-col gap-2 rounded-2xl text-base"
+                  className="h-auto min-h-[96px] flex-col gap-2 rounded-lg text-base"
                   onClick={() => setUploadOpen(true)}
                 >
                   <action.icon className="size-6" aria-hidden />
@@ -92,7 +92,7 @@ export default function DashboardPage() {
                 type="button"
                 aria-disabled="true"
                 title="Coming soon"
-                className="flex h-auto min-h-[96px] flex-col items-center justify-center gap-2 rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card text-sm font-medium text-text-tertiary shadow-card transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-card-hover"
+                className="flex h-auto min-h-[96px] flex-col items-center justify-center gap-2 rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card text-sm font-medium text-text-tertiary shadow-card transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-card-hover"
               >
                 <action.icon className="size-6 text-text-tertiary" aria-hidden />
                 {action.label}
@@ -104,7 +104,7 @@ export default function DashboardPage() {
               <Link
                 key={action.key}
                 href={action.href ?? "#"}
-                className="flex h-auto min-h-[96px] flex-col items-center justify-center gap-2 rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card text-sm font-medium text-foreground shadow-card transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-card-hover"
+                className="flex h-auto min-h-[96px] flex-col items-center justify-center gap-2 rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card text-sm font-medium text-foreground shadow-card transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-card-hover"
               >
                 <action.icon className="size-6 text-brand-teal" aria-hidden />
                 {action.label}

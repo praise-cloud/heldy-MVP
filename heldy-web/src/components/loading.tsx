@@ -3,7 +3,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 export function DocumentCardSkeleton() {
   return (
     <div
-      className="overflow-hidden rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card shadow-card"
+      className="overflow-hidden rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card shadow-card"
       aria-busy="true"
       aria-label="Loading document"
     >
@@ -20,7 +20,7 @@ export function DocumentCardSkeleton() {
 export function DocumentRowSkeleton() {
   return (
     <div
-      className="flex items-center gap-3 rounded-xl border border-border bg-bg-card px-4 py-3"
+      className="flex items-center gap-3 rounded-lg border border-border bg-bg-card px-4 py-3"
       aria-busy="true"
       aria-label="Loading document"
     >
@@ -36,7 +36,7 @@ export function DocumentRowSkeleton() {
 export function StatCardSkeleton() {
   return (
     <div
-      className="flex flex-col items-center justify-center rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card/60 px-6 py-6"
+      className="flex flex-col items-center justify-center rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card/60 px-6 py-6"
       aria-busy="true"
       aria-label="Loading statistic"
     >

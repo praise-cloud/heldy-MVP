@@ -70,7 +70,7 @@ export default function DocumentsPage() {
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-semibold text-foreground">Documents</h1>
+          <h1 className="text-[28px] font-semibold text-foreground">Documents</h1>
           <p className="mt-1 text-sm text-text-secondary">
             {total} record{total === 1 ? "" : "s"}
           </p>
@@ -94,7 +94,7 @@ export default function DocumentsPage() {
             onChange={(e) => setQ(e.target.value)}
             placeholder="Search by name…"
             aria-label="Search documents"
-            className="h-11 rounded-xl pl-10"
+            className="pl-10"
           />
         </div>
 
@@ -108,7 +108,7 @@ export default function DocumentsPage() {
             setOrder(o);
           }}
         >
-          <SelectTrigger className="h-11 rounded-xl" aria-label="Sort documents">
+          <SelectTrigger aria-label="Sort documents">
             <SelectValue />
           </SelectTrigger>
           <SelectContent>
@@ -121,7 +121,7 @@ export default function DocumentsPage() {
 
         {/* View toggle */}
         <div
-          className="flex items-center rounded-xl border border-border bg-bg-card p-1"
+          className="flex items-center rounded-lg border border-border bg-bg-card p-1"
           role="group"
           aria-label="View"
         >
@@ -131,7 +131,7 @@ export default function DocumentsPage() {
             aria-pressed={view === "grid"}
             onClick={() => setView("grid")}
             className={cn(
-              "flex size-9 items-center justify-center rounded-lg transition-colors",
+              "flex size-10 items-center justify-center rounded-md transition-colors",
               view === "grid" ? "bg-brand-teal/15 text-brand-teal" : "text-text-tertiary hover:text-text-secondary",
             )}
           >
@@ -143,7 +143,7 @@ export default function DocumentsPage() {
             aria-pressed={view === "list"}
             onClick={() => setView("list")}
             className={cn(
-              "flex size-9 items-center justify-center rounded-lg transition-colors",
+              "flex size-10 items-center justify-center rounded-md transition-colors",
               view === "list" ? "bg-brand-teal/15 text-brand-teal" : "text-text-tertiary hover:text-text-secondary",
             )}
           >
@@ -160,7 +160,7 @@ export default function DocumentsPage() {
             onClick={() => selectCategory(undefined)}
             aria-pressed={!categoryId}
             className={cn(
-              "rounded-full px-4 py-1.5 text-sm font-medium transition-colors",
+              "rounded-full px-4 py-2.5 text-sm font-medium transition-colors",
               !categoryId
                 ? "bg-brand-teal text-[#0A0A0A]"
                 : "bg-bg-card text-text-secondary hover:bg-white/5",
@@ -175,7 +175,7 @@ export default function DocumentsPage() {
               onClick={() => selectCategory(categoryId === cat.id ? undefined : cat.id)}
               aria-pressed={categoryId === cat.id}
               className={cn(
-                "rounded-full px-4 py-1.5 text-sm font-medium transition-colors",
+                "rounded-full px-4 py-2.5 text-sm font-medium transition-colors",
                 categoryId === cat.id
                   ? "bg-brand-teal/10 text-brand-teal"
                   : "bg-bg-card text-text-secondary hover:bg-white/5",

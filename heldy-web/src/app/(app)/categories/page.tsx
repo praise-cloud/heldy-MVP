@@ -75,7 +75,7 @@ export default function CategoriesPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-semibold text-foreground">Categories</h1>
+        <h1 className="text-[28px] font-semibold text-foreground">Categories</h1>
         <p className="mt-1 text-sm text-text-secondary">
           Organize your records. {categories.data?.length ?? 0} categories in use.
         </p>
@@ -84,7 +84,7 @@ export default function CategoriesPage() {
       {/* Create form */}
       <form
         onSubmit={onSubmit}
-        className="flex flex-wrap items-end gap-3 rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card p-6 shadow-card"
+        className="flex flex-wrap items-end gap-3 rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card p-6 shadow-card"
         noValidate
       >
         <div className="min-w-[220px] flex-1 space-y-2">
@@ -97,7 +97,6 @@ export default function CategoriesPage() {
               setError(null);
             }}
             placeholder="e.g. Cardiology"
-            className="h-11 rounded-xl"
             aria-invalid={!!error}
             aria-describedby={error ? "category-error" : undefined}
           />
@@ -126,7 +125,7 @@ export default function CategoriesPage() {
       {categories.isPending ? (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {Array.from({ length: 6 }).map((_, i) => (
-            <Skeleton key={i} className="h-20 rounded-2xl" />
+            <Skeleton key={i} className="h-20 rounded-lg" />
           ))}
         </div>
       ) : categories.data && categories.data.length > 0 ? (
@@ -134,7 +133,7 @@ export default function CategoriesPage() {
           {categories.data.map((cat) => (
             <li
               key={cat.id}
-              className="flex items-center gap-3 rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card p-4 shadow-card transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-card-hover"
+              className="flex items-center gap-3 rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card p-4 shadow-card transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-card-hover"
             >
               <span
                 className={`flex size-10 shrink-0 items-center justify-center rounded-xl ${categoryTone(cat.category_name)}`}

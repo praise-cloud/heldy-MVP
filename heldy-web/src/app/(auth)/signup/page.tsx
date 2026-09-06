@@ -33,8 +33,6 @@ const schema = z.object({
 
 type FormValues = z.infer<typeof schema>;
 
-const fieldClasses = "h-12 rounded-xl";
-
 export default function SignupPage() {
   const router = useRouter();
   const setAuth = useAuthStore((s) => s.setAuth);
@@ -70,7 +68,7 @@ export default function SignupPage() {
   }
 
   return (
-    <div className="rounded-2xl border border-border bg-card p-6 shadow-card sm:p-8">
+    <div className="rounded-lg border border-border bg-card p-6 shadow-card sm:p-8">
       <div className="mb-6">
         <h1 className="text-xl font-semibold text-foreground">Create account</h1>
         <p className="mt-1 text-sm text-text-secondary">
@@ -84,7 +82,6 @@ export default function SignupPage() {
             <Label htmlFor="first_name">First name</Label>
             <Input
               id="first_name"
-              className={fieldClasses}
               placeholder="Ada"
               autoComplete="given-name"
               aria-invalid={!!errors.first_name}
@@ -101,7 +98,6 @@ export default function SignupPage() {
             <Label htmlFor="last_name">Last name</Label>
             <Input
               id="last_name"
-              className={fieldClasses}
               placeholder="Okafor"
               autoComplete="family-name"
               aria-invalid={!!errors.last_name}
@@ -121,7 +117,6 @@ export default function SignupPage() {
           <Input
             id="email"
             type="email"
-            className={fieldClasses}
             placeholder="you@example.com"
             autoComplete="email"
             aria-invalid={!!errors.email}
@@ -142,7 +137,6 @@ export default function SignupPage() {
           <Input
             id="phone"
             type="tel"
-            className={fieldClasses}
             placeholder="+2348012345678"
             autoComplete="tel"
             inputMode="tel"
@@ -166,7 +160,6 @@ export default function SignupPage() {
           <Input
             id="password"
             type="password"
-            className={fieldClasses}
             placeholder="8+ chars, upper, lower, number"
             autoComplete="new-password"
             aria-invalid={!!errors.password}

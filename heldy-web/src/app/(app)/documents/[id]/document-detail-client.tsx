@@ -64,10 +64,10 @@ export function DocumentDetailClient({ id }: { id: string }) {
       <div className="space-y-4">
         <Skeleton className="h-8 w-40" />
         <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
-          <Skeleton className="h-80 rounded-2xl" />
+          <Skeleton className="h-80 rounded-lg" />
           <div className="space-y-3">
-            <Skeleton className="h-40 rounded-2xl" />
-            <Skeleton className="h-24 rounded-2xl" />
+            <Skeleton className="h-40 rounded-lg" />
+            <Skeleton className="h-24 rounded-lg" />
           </div>
         </div>
       </div>
@@ -105,7 +105,7 @@ export function DocumentDetailClient({ id }: { id: string }) {
           <ArrowLeft className="size-4" aria-hidden />
           Back to documents
         </Link>
-        <h1 className="mt-3 text-2xl font-semibold text-foreground break-words">
+        <h1 className="mt-3 text-[28px] font-semibold text-foreground break-words">
           {d.file_name}
         </h1>
         <div className="mt-2 flex flex-wrap items-center gap-3">
@@ -119,7 +119,7 @@ export function DocumentDetailClient({ id }: { id: string }) {
       <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
         {/* Preview panel */}
         <section
-          className="flex min-h-[320px] flex-col items-center justify-center gap-4 rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-raised p-8"
+          className="flex min-h-[320px] flex-col items-center justify-center gap-4 rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-raised p-8"
           aria-label="Document preview"
         >
           <span className="flex size-20 items-center justify-center rounded-2xl bg-brand-blue/10">
@@ -145,7 +145,7 @@ export function DocumentDetailClient({ id }: { id: string }) {
         {/* Details */}
         <div className="space-y-6">
           <section
-            className="rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card p-6 shadow-card"
+            className="rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card p-6 shadow-card"
             aria-label="Document details"
           >
             <h2 className="text-sm font-semibold uppercase tracking-wide text-text-tertiary">
@@ -167,7 +167,7 @@ export function DocumentDetailClient({ id }: { id: string }) {
 
           {d.notes && (
             <section
-              className="rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card p-6 shadow-card"
+              className="rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card p-6 shadow-card"
               aria-label="Notes"
             >
               <h2 className="text-sm font-semibold uppercase tracking-wide text-text-tertiary">

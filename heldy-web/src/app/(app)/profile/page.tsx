@@ -125,18 +125,18 @@ export default function ProfilePage() {
       <div className="space-y-6">
         <Skeleton className="h-24 w-24 rounded-full" />
         <Skeleton className="h-8 w-48" />
-        <Skeleton className="h-40 rounded-2xl" />
+        <Skeleton className="h-40 rounded-lg" />
       </div>
     );
   }
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
-      <h1 className="text-2xl font-semibold text-foreground">Profile</h1>
+      <h1 className="text-[28px] font-semibold text-foreground">Profile</h1>
 
       {/* Identity card */}
       <section
-        className="rounded-2xl border border-[rgba(34,34,34,0.5)] bg-bg-card p-6 shadow-card sm:p-8"
+        className="rounded-lg border border-[rgba(34,34,34,0.5)] bg-bg-card p-6 shadow-card sm:p-8"
         aria-label="Personal information"
       >
         <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
@@ -173,7 +173,7 @@ export default function ProfilePage() {
 
       {/* Subscription */}
       <section
-        className="rounded-2xl border border-brand-teal/30 bg-gradient-to-br from-brand-teal/10 via-brand-blue/10 to-transparent p-6 shadow-card"
+        className="rounded-lg border border-brand-teal/30 bg-gradient-to-br from-brand-teal/10 via-brand-blue/10 to-transparent p-6 shadow-card"
         aria-label="Subscription"
       >
         <div className="flex items-start justify-between gap-4">
@@ -202,7 +202,7 @@ export default function ProfilePage() {
 
       {/* Danger zone */}
       <section
-        className="rounded-2xl border border-status-error/30 bg-status-error/5 p-6 shadow-card"
+        className="rounded-lg border border-status-error/30 bg-status-error/5 p-6 shadow-card"
         aria-label="Danger zone"
       >
         <h2 className="flex items-center gap-2 text-sm font-semibold text-status-error">
@@ -232,7 +232,6 @@ export default function ProfilePage() {
                 <Label htmlFor="pf-first">First name</Label>
                 <Input
                   id="pf-first"
-                  className="h-11 rounded-xl"
                   aria-invalid={!!errors.first_name}
                   {...register("first_name")}
                 />
@@ -244,7 +243,6 @@ export default function ProfilePage() {
                 <Label htmlFor="pf-last">Last name</Label>
                 <Input
                   id="pf-last"
-                  className="h-11 rounded-xl"
                   aria-invalid={!!errors.last_name}
                   {...register("last_name")}
                 />
@@ -255,10 +253,9 @@ export default function ProfilePage() {
             </div>
             <div className="space-y-2">
               <Label htmlFor="pf-phone">Phone</Label>
-              <Input
-                id="pf-phone"
-                className="h-11 rounded-xl"
-                placeholder="+234 801 234 5678"
+<Input
+                  id="pf-phone"
+                  placeholder="+234 801 234 5678"
                 aria-invalid={!!errors.phone}
                 {...register("phone")}
               />

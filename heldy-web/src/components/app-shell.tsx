@@ -182,7 +182,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </aside>
 
       {/* ── Mobile header ── */}
-      <header className="sticky top-0 z-30 flex h-14 items-center justify-between border-b border-border/50 bg-bg-base/90 px-4 backdrop-blur-md lg:hidden">
+      <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-border/50 bg-bg-base/90 px-4 backdrop-blur-md lg:hidden">
         <Link href="/dashboard" aria-label="Heldy dashboard">
           <Logo withText={false} />
         </Link>
@@ -236,7 +236,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               type="search"
               placeholder="Search documents…"
               aria-label="Search documents"
-              className="h-10 w-full rounded-xl border border-border bg-bg-raised pl-10 pr-4 text-sm text-foreground placeholder:text-text-tertiary transition-colors focus:border-brand-teal focus:shadow-[0_0_0_3px_rgba(0,212,170,0.15)] focus:outline-none"
+              className="h-10 w-full rounded-md border border-border bg-bg-raised pl-10 pr-4 text-sm text-foreground placeholder:text-text-tertiary transition-colors focus:border-brand-teal focus:shadow-[0_0_0_3px_rgba(0,212,170,0.15)] focus:outline-none"
             />
           </div>
         </div>
@@ -312,8 +312,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   aria-label="Emergency SOS"
                   className="relative flex items-center justify-center"
                 >
-                  <span className="flex size-14 items-center justify-center rounded-2xl bg-gradient-emergency shadow-glow-error">
-                    <Siren className="size-7 text-white" aria-hidden />
+                  <span className="flex size-14 items-center justify-center rounded-lg bg-gradient-emergency shadow-glow-error">
+                    <Siren className="size-12 text-white" aria-hidden />
                   </span>
                 </button>
               );
