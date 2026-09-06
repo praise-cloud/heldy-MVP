@@ -38,7 +38,7 @@
 |-------|-----|-------|
 | `text-primary` | `#FFFFFF` | Headings, primary content |
 | `text-secondary` | `#A0A0A0` | Body text, descriptions |
-| `text-tertiary` | `#666666` | Placeholders, captions, metadata |
+| `text-tertiary` | `#7A7A7A` | Placeholders, captions, metadata |
 | `text-disabled` | `#444444` | Disabled text |
 | `text-on-brand` | `#0A0A0A` | Text on teal/blue gradient buttons |
 
@@ -157,7 +157,7 @@ Use sparingly — cards and modals only, not every surface.
 | `radius-sm` | `8px` | Badges, tags, small elements |
 | `radius-md` | `12px` | Inputs, buttons, small cards |
 | `radius-lg` | `16px` | Cards, modals, panels |
-| `radius-xl` | `24px` | Large cards, hero sections |
+| `radius-xl` | `24px` | Decorative icon/logo containers only (NOT cards) |
 | `radius-full` | `9999px` | Pills, avatars, status dots |
 
 **Rule:** Never exceed 16px for cards. Full-pill only for tags, avatars, and toggle indicators. The existing CSS uses `rounded-3xl` (24px) on cards — that's too much, cap at `rounded-lg` (16px).
