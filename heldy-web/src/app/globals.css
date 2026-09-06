@@ -1,0 +1,209 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-heading: var(--font-inter);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+
+  /* Heldy brand colors */
+  --color-brand-teal: #00d4aa;
+  --color-brand-blue: #4a90e2;
+  --color-brand-purple: #8b5cf6;
+  --color-brand-coral: #ff6b6b;
+  --color-brand-gold: #f1c40f;
+  --color-bg-base: #0a0a0a;
+  --color-bg-raised: #111111;
+  --color-bg-card: #1a1a1a;
+  --color-bg-elevated: #222222;
+  --color-text-secondary: #a0a0a0;
+  --color-text-tertiary: #666666;
+  --color-text-disabled: #444444;
+  --color-status-success: #10b981;
+  --color-status-warning: #f59e0b;
+  --color-status-error: #ef4444;
+  --color-status-info: #3b82f6;
+
+  /* Heldy gradients */
+  --background-image-gradient-cta: linear-gradient(135deg, #00d4aa, #4a90e2);
+  --background-image-gradient-premium: linear-gradient(
+    135deg,
+    #00d4aa,
+    #4a90e2,
+    #8b5cf6
+  );
+  --background-image-gradient-emergency: linear-gradient(
+    135deg,
+    #ef4444,
+    #ff6b6b
+  );
+
+  /* Heldy radius scale: 8 / 12 / 16 / 24 */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 1.75rem;
+  --radius-4xl: 2rem;
+
+  /* Heldy shadows */
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-glow-teal: 0 0 20px rgba(0, 212, 170, 0.25);
+  --shadow-glow-blue: 0 0 20px rgba(74, 144, 226, 0.25);
+  --shadow-glow-error: 0 0 20px rgba(239, 68, 68, 0.3);
+}
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ffffff;
+  --card: #1a1a1a;
+  --card-foreground: #ffffff;
+  --popover: #222222;
+  --popover-foreground: #ffffff;
+  --primary: #00d4aa;
+  --primary-foreground: #0a0a0a;
+  --secondary: #222222;
+  --secondary-foreground: #ffffff;
+  --muted: #111111;
+  --muted-foreground: #a0a0a0;
+  --accent: #111111;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #222222;
+  --input: #222222;
+  --ring: #00d4aa;
+  --radius: 1rem;
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #a0a0a0;
+  --sidebar-primary: #00d4aa;
+  --sidebar-primary-foreground: #0a0a0a;
+  --sidebar-accent: rgba(0, 212, 170, 0.1);
+  --sidebar-accent-foreground: #00d4aa;
+  --sidebar-border: #1a1a1a;
+  --sidebar-ring: #00d4aa;
+  --chart-1: #00d4aa;
+  --chart-2: #4a90e2;
+  --chart-3: #8b5cf6;
+  --chart-4: #f1c40f;
+  --chart-5: #ff6b6b;
+}
+
+/* Heldy is dark-only. Keep .dark in sync for the dark: variant classes. */
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ffffff;
+  --card: #1a1a1a;
+  --card-foreground: #ffffff;
+  --popover: #222222;
+  --popover-foreground: #ffffff;
+  --primary: #00d4aa;
+  --primary-foreground: #0a0a0a;
+  --secondary: #222222;
+  --secondary-foreground: #ffffff;
+  --muted: #111111;
+  --muted-foreground: #a0a0a0;
+  --accent: #111111;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #222222;
+  --input: #222222;
+  --ring: #00d4aa;
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #a0a0a0;
+  --sidebar-primary: #00d4aa;
+  --sidebar-primary-foreground: #0a0a0a;
+  --sidebar-accent: rgba(0, 212, 170, 0.1);
+  --sidebar-accent-foreground: #00d4aa;
+  --sidebar-border: #1a1a1a;
+  --sidebar-ring: #00d4aa;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Focus ring per design system */
+:focus-visible {
+  outline: 2px solid #00d4aa;
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 8px;
+  border: 2px solid #0a0a0a;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #444444;
+}
