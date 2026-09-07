@@ -1,9 +1,7 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
 # dependencies
 node_modules/
 
-# Expo
+# Expo (legacy MVP)
 .expo/
 dist/
 web-build/
@@ -32,6 +30,8 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+.env.*
 
 # typescript
 *.tsbuildinfo
@@ -39,3 +39,39 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Next.js build
+.next/
+out/
+
+# Private investor materials
+heldy-documentation/
+
+# Legacy app (old Next.js web — replaced by heldy-web)
+heldy/app/
+heldy/components/
+heldy/context/
+heldy/lib/
+heldy/scripts/
+heldy/supabase/
+heldy/heldy/
+heldy/node_modules/
+heldy/.next/
+heldy/package.json
+heldy/package-lock.json
+heldy/next.config.js
+heldy/postcss.config.js
+heldy/tailwind.config.js
+heldy/tsconfig.json
+heldy/next-env.d.ts
+heldy/tsconfig.tsbuildinfo
+heldy/README.md
+heldy/.env.local
+heldy/.env.local.example
+
+# Agent config (local-only)
+heldy-web/AGENTS.md
+heldy-web/CLAUDE.md
+
+# OS
+Thumbs.db
